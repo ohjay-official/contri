@@ -1,0 +1,775 @@
+{
+  "ranAt": "2026-12-05T13:43:32.187Z",
+  "authenticated": true,
+  "tokens": [
+    {
+      "assetId": "nep141:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+      "blockchain": "near",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:eth-0xdac17f958d2ee523a2206206994597c13d831ec7.omft.near",
+      "blockchain": "eth",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near",
+      "blockchain": "eth",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:tron-d28a265909efecdcee7c5028585214ea0b96f015.omft.near",
+      "blockchain": "tron",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:sol-c800a4bd850783ccb82c2b2c7e84175443606352.omft.near",
+      "blockchain": "sol",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:usdt.tether-token.near",
+      "blockchain": "near",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "usdt.tether-token.near",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:arb-0xaf88d065e77c8cc2239327c5edb3a432268e5831.omft.near",
+      "blockchain": "arb",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:base-0x833589fcd6edb6e08f4c7c32d4f71b54bda02913.omft.near",
+      "blockchain": "base",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:sol-5ce3bf3a31af18be40ba30f721101b4341690186.omft.near",
+      "blockchain": "sol",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:gnosis-0x2a22f9c3b484c3629090feed35f17ff8f88f76f0.omft.near",
+      "blockchain": "gnosis",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0x2a22f9c3b484c3629090feed35f17ff8f88f76f0",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:gnosis-0x4ecaba5870353805a9f068101a40e0f32ed605c6.omft.near",
+      "blockchain": "gnosis",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "0x4ecaba5870353805a9f068101a40e0f32ed605c6",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:pol-0x3c499c542cef5e3811e1192ce70d8cc03d5c3359.omdep.near",
+      "blockchain": "pol",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:pol-0xc2132d05d31c914a87c6611c10748aeb04b58e8f.omdep.near",
+      "blockchain": "pol",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:bnb-0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d.omdep.near",
+      "blockchain": "bsc",
+      "symbol": "USDC",
+      "decimals": 18,
+      "contractAddress": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+      "blockchain": "bsc",
+      "symbol": "USDT",
+      "decimals": 18,
+      "contractAddress": "0x55d398326f99059ff775485246999027b3197955",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:aptos-88cb7619440a914fe6400149a12b443c3ac21d59.omft.near",
+      "blockchain": "aptos",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "0x357b0b74bc833e95a115ad22604854d6b0fca151cecd94111770e5d6ffc9dc2b",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:aptos-34ee497f210c5a511e8d5b53bc56d75b63612bb5.omft.near",
+      "blockchain": "aptos",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0xbae207659db88bea0cbead6da0ed00aac12edcdda169e591cd41c94180b46f3b",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep245:v2_1.omni.hot.tg:10_359RPSJVdTxwTJT9TyGssr2rFoWo",
+      "blockchain": "op",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep245:v2_1.omni.hot.tg:10_A2ewyUyDp6qsue1jqZsGypkCxRJ",
+      "blockchain": "op",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep141:avax-0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7.omdep.near",
+      "blockchain": "avax",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:avax-0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e.omdep.near",
+      "blockchain": "avax",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep245:v2_1.omni.hot.tg:1117_3tsdfyziyc7EJbP2aULWSKU4toBaAcN4FdTgfm5W1mC4ouR",
+      "blockchain": "ton",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "EQCxE6mUtQJKFnGfaROTKOt1lZbDiiX1kCixRv7Nw2Id_sDs",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:sui-c1b81ecaf27933252d31a963bc5e9458f13c18ce.omft.near",
+      "blockchain": "sui",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep245:v2_1.omni.hot.tg:1100_111bzQBB65GxAPAVoxqmMcgYo5oS3txhqs1Uh1cgahKQUeTUq1TJu",
+      "blockchain": "stellar",
+      "symbol": "USDC",
+      "decimals": 7,
+      "contractAddress": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep245:v2_1.omni.hot.tg:143_2dmLwYWkCQKyTjeUPAsGJuiVLbFx",
+      "blockchain": "monad",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep245:v2_1.omni.hot.tg:196_2dK9kLNR7Ekq7su8FxNGiUW3djTw",
+      "blockchain": "xlayer",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0x74b7f16337b8972027f6196a17a631ac6de26d22",
+      "price": 0.99959
+    },
+    {
+      "assetId": "nep245:v2_1.omni.hot.tg:534352_4RG3Q2wFsMQmd45m5m89RjsLfupA",
+      "blockchain": "scroll",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "0xf55bec9cafdbe8730f096aa55dad6d22d44099df",
+      "price": 0.999093
+    },
+    {
+      "assetId": "nep141:miden-0x5cb79d29507d3ad17bb6dc60279e89.omft.near",
+      "blockchain": "miden",
+      "symbol": "USDT",
+      "decimals": 6,
+      "contractAddress": "0x5cb79d29507d3ad17bb6dc60279e89",
+      "price": 0.999093
+    },
+    {
+      "assetId": "1cs_v1:hypercore:hip1:0x6d1e7cde53ba9467b783cb7c530ce054",
+      "blockchain": "hypercore",
+      "symbol": "USDC",
+      "decimals": 8,
+      "contractAddress": "0x6d1e7cde53ba9467b783cb7c530ce054",
+      "price": 0.99959
+    },
+    {
+      "assetId": "1cs_v1:hypercore:erc20:0xb88339CB7199b77E23DB6E890353E22632Ba630f",
+      "blockchain": "hypercore",
+      "symbol": "USDC",
+      "decimals": 6,
+      "contractAddress": "0xb88339CB7199b77E23DB6E890353E22632Ba630f",
+      "price": 0.99959
+    }
+  ],
+  "quotes": [
+    {
+      "label": "topup 2 USDT tron -> near USDT (INTENTS)",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:tron-d28a265909efecdcee7c5028585214ea0b96f015.omft.near",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "2000000",
+        "refundTo": "TXemJjdrwarU8gwk36ZtKnhSkGm6Bemsiy",
+        "refundType": "ORIGIN_CHAIN",
+        "recipient": "0x1111111111111111111111111111111111111111",
+        "recipientType": "INTENTS",
+        "deadline": "2026-12-05T14:13:32.543Z"
+      },
+      "status": 400,
+      "response": {
+        "message": "Amount is too low for bridge, try at least 2324146",
+        "correlationId": "27d7023b-1be5-45ad-81e2-ffa27ecea64c",
+        "timestamp": "2026-12-05T13:43:33.102Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "topup 10 USDT tron -> near USDT (INTENTS)",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:tron-d28a265909efecdcee7c5028585214ea0b96f015.omft.near",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "10000000",
+        "refundTo": "TXemJjdrwarU8gwk36ZtKnhSkGm6Bemsiy",
+        "refundType": "ORIGIN_CHAIN",
+        "recipient": "0x1111111111111111111111111111111111111111",
+        "recipientType": "INTENTS",
+        "deadline": "2026-12-05T14:13:33.143Z"
+      },
+      "status": 201,
+      "response": {
+        "quote": {
+          "amountIn": "10000000",
+          "amountInFormatted": "10.0",
+          "amountInUsd": "9.990930000000",
+          "minAmountIn": "10000000",
+          "amountOut": "9987982",
+          "amountOutFormatted": "9.987982",
+          "amountOutUsd": "9.978922900326",
+          "minAmountOut": "9888102",
+          "timeEstimate": 82,
+          "refundFee": "1324146",
+          "withdrawFee": "0"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:tron-d28a265909efecdcee7c5028585214ea0b96f015.omft.near",
+          "depositType": "ORIGIN_CHAIN",
+          "destinationAsset": "nep141:usdt.tether-token.near",
+          "amount": "10000000",
+          "refundTo": "TXemJjdrwarU8gwk36ZtKnhSkGm6Bemsiy",
+          "refundType": "ORIGIN_CHAIN",
+          "recipient": "0x1111111111111111111111111111111111111111",
+          "recipientType": "INTENTS",
+          "deadline": "2026-12-05T14:13:33.143Z",
+          "confidentiality": "public",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:37VzVmyLYQA7Tjs1x1Q35yJrKRzSpt7nTgGZhqfbtbARFp7XQLiWYJZ71CKxgtHozddPbE9dW4CmdhsJAoc4StuP",
+        "timestamp": "2026-12-05T13:43:33.199Z",
+        "correlationId": "9dd9fcd8-066b-424e-adce-382f05ce7835"
+      }
+    },
+    {
+      "label": "topup 2 USDT bsc -> near USDT (INTENTS)",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "2000000000000000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "ORIGIN_CHAIN",
+        "recipient": "0x1111111111111111111111111111111111111111",
+        "recipientType": "INTENTS",
+        "deadline": "2026-12-05T14:13:33.648Z"
+      },
+      "status": 201,
+      "response": {
+        "quote": {
+          "amountIn": "2000000000000000000",
+          "amountInFormatted": "2.0",
+          "amountInUsd": "1.998186000000",
+          "minAmountIn": "2000000000000000000",
+          "amountOut": "1999396",
+          "amountOutFormatted": "1.999396",
+          "amountOutUsd": "1.997582547828",
+          "minAmountOut": "1979402",
+          "timeEstimate": 37,
+          "refundFee": "10009078234502329",
+          "withdrawFee": "0"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+          "depositType": "ORIGIN_CHAIN",
+          "destinationAsset": "nep141:usdt.tether-token.near",
+          "amount": "2000000000000000000",
+          "refundTo": "0x1111111111111111111111111111111111111111",
+          "refundType": "ORIGIN_CHAIN",
+          "recipient": "0x1111111111111111111111111111111111111111",
+          "recipientType": "INTENTS",
+          "deadline": "2026-12-05T14:13:33.648Z",
+          "confidentiality": "public",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:gku85ruH8x6WqUEHLmKENJUvAvF99KXYPTmJ7CYVehXMVF3JmJPgMNToRz5wMLJkhzjD73doqB6PFPhAjKdANF2",
+        "timestamp": "2026-12-05T13:43:33.695Z",
+        "correlationId": "63ea27fd-b9b6-4370-bd2d-2948ae22b7a8"
+      }
+    },
+    {
+      "label": "cashout 2 USDT near(INTENTS) -> tron",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:tron-d28a265909efecdcee7c5028585214ea0b96f015.omft.near",
+        "amount": "2000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "INTENTS",
+        "recipient": "TXemJjdrwarU8gwk36ZtKnhSkGm6Bemsiy",
+        "recipientType": "DESTINATION_CHAIN",
+        "deadline": "2026-12-05T14:13:34.071Z"
+      },
+      "status": 400,
+      "response": {
+        "message": "Amount is too low for bridge, try at least 2350214",
+        "correlationId": "381732c2-5ae7-4c07-8393-d017b946ee52",
+        "timestamp": "2026-12-05T13:43:34.933Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "cashout 2 USDT near(INTENTS) -> bsc",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+        "amount": "2000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "INTENTS",
+        "recipient": "0x2222222222222222222222222222222222222222",
+        "recipientType": "DESTINATION_CHAIN",
+        "deadline": "2026-12-05T14:13:34.975Z"
+      },
+      "status": 201,
+      "response": {
+        "quote": {
+          "amountIn": "2000000",
+          "amountInFormatted": "2.0",
+          "amountInUsd": "1.998186000000",
+          "minAmountIn": "2000000",
+          "amountOut": "1989388051709958900",
+          "amountOutFormatted": "1.9893880517099589",
+          "amountOutUsd": "1.987583676747",
+          "minAmountOut": "1969494171192859311",
+          "timeEstimate": 15,
+          "refundFee": "0",
+          "withdrawFee": "10009078236331249"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "INTENTS",
+          "destinationAsset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+          "amount": "2000000",
+          "refundTo": "0x1111111111111111111111111111111111111111",
+          "refundType": "INTENTS",
+          "recipient": "0x2222222222222222222222222222222222222222",
+          "recipientType": "DESTINATION_CHAIN",
+          "deadline": "2026-12-05T14:13:34.975Z",
+          "confidentiality": "public",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:4Pg5WTQoC6fn4oiCRj2fst8PHWzioD6tnLrRhn5a9Dczn5TcgG8cf96xCeUeux9C2segTQXEgQnhxUfv5qaBEc4k",
+        "timestamp": "2026-12-05T13:43:35.020Z",
+        "correlationId": "c564e577-d9d5-4fbe-b541-49c695fc06a9"
+      }
+    },
+    {
+      "label": "cashout 2 USDT near(INTENTS) -> sol",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:sol-c800a4bd850783ccb82c2b2c7e84175443606352.omft.near",
+        "amount": "2000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "INTENTS",
+        "recipient": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "recipientType": "DESTINATION_CHAIN",
+        "deadline": "2026-12-05T14:13:35.405Z"
+      },
+      "status": 201,
+      "response": {
+        "quote": {
+          "amountIn": "2000000",
+          "amountInFormatted": "2.0",
+          "amountInUsd": "1.998186000000",
+          "minAmountIn": "2000000",
+          "amountOut": "1989558",
+          "amountOutFormatted": "1.989558",
+          "amountOutUsd": "1.987753470894",
+          "minAmountOut": "1969662",
+          "timeEstimate": 7,
+          "refundFee": "0",
+          "withdrawFee": "10010"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "INTENTS",
+          "destinationAsset": "nep141:sol-c800a4bd850783ccb82c2b2c7e84175443606352.omft.near",
+          "amount": "2000000",
+          "refundTo": "0x1111111111111111111111111111111111111111",
+          "refundType": "INTENTS",
+          "recipient": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+          "recipientType": "DESTINATION_CHAIN",
+          "deadline": "2026-12-05T14:13:35.405Z",
+          "confidentiality": "public",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:5d76SXaATq7YiuygExNzzhaHeVwsnBM5Hgp77e7rKgkHYBYWRrEkz4cBjqgCJTMPmhZ9QpMMsGWPMzUEz2PqfFxm",
+        "timestamp": "2026-12-05T13:43:35.457Z",
+        "correlationId": "45126900-f282-489a-b55c-5bb6a44b8a20"
+      }
+    },
+    {
+      "label": "cashout 2 USDT near(INTENTS) -> near",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "2000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "INTENTS",
+        "recipient": "contri-probe.near",
+        "recipientType": "DESTINATION_CHAIN",
+        "deadline": "2026-12-05T14:13:35.862Z"
+      },
+      "status": 400,
+      "response": {
+        "message": "Internal server error",
+        "correlationId": "12983f99-654e-49be-b6e6-61e8167e9b97",
+        "timestamp": "2026-12-05T13:43:36.072Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "cashout 10 USDT near(INTENTS) -> tron",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:tron-d28a265909efecdcee7c5028585214ea0b96f015.omft.near",
+        "amount": "10000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "INTENTS",
+        "recipient": "TXemJjdrwarU8gwk36ZtKnhSkGm6Bemsiy",
+        "recipientType": "DESTINATION_CHAIN",
+        "deadline": "2026-12-05T14:13:36.114Z"
+      },
+      "status": 201,
+      "response": {
+        "quote": {
+          "amountIn": "10000000",
+          "amountInFormatted": "10.0",
+          "amountInUsd": "9.990930000000",
+          "minAmountIn": "10000000",
+          "amountOut": "8666071",
+          "amountOutFormatted": "8.666071",
+          "amountOutUsd": "8.658210873603",
+          "minAmountOut": "8579410",
+          "timeEstimate": 65,
+          "refundFee": "0",
+          "withdrawFee": "1324146"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "INTENTS",
+          "destinationAsset": "nep141:tron-d28a265909efecdcee7c5028585214ea0b96f015.omft.near",
+          "amount": "10000000",
+          "refundTo": "0x1111111111111111111111111111111111111111",
+          "refundType": "INTENTS",
+          "recipient": "TXemJjdrwarU8gwk36ZtKnhSkGm6Bemsiy",
+          "recipientType": "DESTINATION_CHAIN",
+          "deadline": "2026-12-05T14:13:36.114Z",
+          "confidentiality": "public",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:4d89XXmCgwfPo8sUGR2x8ngwtMEDd5fyrGVS6NYcpDf9DS61fYAc1Lb3Hv9i44HPxxCFoiwKQjvFpm7T9nLA5NMx",
+        "timestamp": "2026-12-05T13:43:36.161Z",
+        "correlationId": "6a1d49d2-bb12-4a76-adc4-cda77166df0c"
+      }
+    },
+    {
+      "label": "cashout 10 USDT near(INTENTS) -> bsc",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+        "amount": "10000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "INTENTS",
+        "recipient": "0x2222222222222222222222222222222222222222",
+        "recipientType": "DESTINATION_CHAIN",
+        "deadline": "2026-12-05T14:13:36.903Z"
+      },
+      "status": 201,
+      "response": {
+        "quote": {
+          "amountIn": "10000000",
+          "amountInFormatted": "10.0",
+          "amountInUsd": "9.990930000000",
+          "minAmountIn": "10000000",
+          "amountOut": "9986972214917798100",
+          "amountOutFormatted": "9.9869722149177981",
+          "amountOutUsd": "9.977914031119",
+          "minAmountOut": "9887102492768620119",
+          "timeEstimate": 15,
+          "refundFee": "0",
+          "withdrawFee": "10009078234502329"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "INTENTS",
+          "destinationAsset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+          "amount": "10000000",
+          "refundTo": "0x1111111111111111111111111111111111111111",
+          "refundType": "INTENTS",
+          "recipient": "0x2222222222222222222222222222222222222222",
+          "recipientType": "DESTINATION_CHAIN",
+          "deadline": "2026-12-05T14:13:36.903Z",
+          "confidentiality": "public",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:4nc4rVhqbhhFzX2pAyj7oyMagSW6o2tHx7Z4skESXi4VN4n4kYh72CsNLfpBAT1KD9c1VW4GHXw2GeNBhDuWp6ax",
+        "timestamp": "2026-12-05T13:43:36.947Z",
+        "correlationId": "3ce80cc0-0967-4f57-8b2e-154e13c0b588"
+      }
+    },
+    {
+      "label": "cashout 10 USDT near(INTENTS) -> sol",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:sol-c800a4bd850783ccb82c2b2c7e84175443606352.omft.near",
+        "amount": "10000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "INTENTS",
+        "recipient": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "recipientType": "DESTINATION_CHAIN",
+        "deadline": "2026-12-05T14:13:37.318Z"
+      },
+      "status": 201,
+      "response": {
+        "quote": {
+          "amountIn": "10000000",
+          "amountInFormatted": "10.0",
+          "amountInUsd": "9.990930000000",
+          "minAmountIn": "10000000",
+          "amountOut": "9987828",
+          "amountOutFormatted": "9.987828",
+          "amountOutUsd": "9.978769040004",
+          "minAmountOut": "9887949",
+          "timeEstimate": 7,
+          "refundFee": "0",
+          "withdrawFee": "10010"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "INTENTS",
+          "destinationAsset": "nep141:sol-c800a4bd850783ccb82c2b2c7e84175443606352.omft.near",
+          "amount": "10000000",
+          "refundTo": "0x1111111111111111111111111111111111111111",
+          "refundType": "INTENTS",
+          "recipient": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+          "recipientType": "DESTINATION_CHAIN",
+          "deadline": "2026-12-05T14:13:37.318Z",
+          "confidentiality": "public",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:2hHg5jKBJQZrd36WsQSutn7AZaqeSDZGoWcNbtv9B8aircLCPhbgaqMuwmvx1UgjC7wrvmAoGgwtanAdvb57Ch8y",
+        "timestamp": "2026-12-05T13:43:37.371Z",
+        "correlationId": "f4e3c00d-510c-4126-939a-9dea73740475"
+      }
+    },
+    {
+      "label": "cashout 10 USDT near(INTENTS) -> near",
+      "request": {
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "slippageTolerance": 100,
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "10000000",
+        "refundTo": "0x1111111111111111111111111111111111111111",
+        "refundType": "INTENTS",
+        "recipient": "contri-probe.near",
+        "recipientType": "DESTINATION_CHAIN",
+        "deadline": "2026-12-05T14:13:37.837Z"
+      },
+      "status": 400,
+      "response": {
+        "message": "Internal server error",
+        "correlationId": "ceadaf15-39e4-49e5-9d95-e38828547ccf",
+        "timestamp": "2026-12-05T13:43:38.119Z",
+        "path": "/v0/quote"
+      }
+    }
+  ],
+  "bridge": {
+    "status": 403,
+    "body": "<!doctype html><meta charset=\"utf-8\"><meta name=viewport content=\"width=device-width, initial-scale=1\"><title>403</title>403 Forbidden"
+  },
+  "errors": [],
+  "chains": [
+    "abs",
+    "adi",
+    "aleo",
+    "aptos",
+    "arb",
+    "avax",
+    "base",
+    "bch",
+    "bera",
+    "bsc",
+    "btc",
+    "cardano",
+    "dash",
+    "doge",
+    "eth",
+    "fogo",
+    "gnosis",
+    "hood",
+    "hypercore",
+    "ltc",
+    "miden",
+    "monad",
+    "movement",
+    "near",
+    "op",
+    "plasma",
+    "pol",
+    "prl",
+    "qtc",
+    "scroll",
+    "sol",
+    "starknet",
+    "stellar",
+    "sui",
+    "ton",
+    "tron",
+    "xlayer",
+    "xrp",
+    "zec"
+  ]
+}
