@@ -1,0 +1,765 @@
+{
+  "ranAt": "2026-12-26T09:03:11.893Z",
+  "partnerKey": true,
+  "steps": [
+    {
+      "label": "authenticate (nep413, versioned nonce, empty intents)",
+      "path": "/v0/auth/authenticate",
+      "status": 201,
+      "request": {
+        "signedData": {
+          "standard": "nep413",
+          "payload": {
+            "message": "{\"signer_id\":\"f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a\",\"deadline\":\"2026-12-26T09:07:12Z\",\"intents\":[]}",
+            "nonce": "Vij2xgAlKBKzAIB1/4XC9BhAecslTsL0GIUkKUpTa/Q=",
+            "recipient": "intents.near"
+          },
+          "public_key": "ed25519:HUnuGwthdbh8BxG21ixEthcvMPmjU5L7Z3xDg8eJ3qm3",
+          "signature": "ed25519:pT1nsShh2aRYiTh2qQ1NDq8QcLAbQjFHkbtyQouCmG7vr5z1yg6grLoG3z8NL8MiPibfB7mdPdCiSBubxMQB8Ws"
+        }
+      },
+      "response": {
+        "accessToken": "eyJhbGciOiJS...",
+        "refreshToken": "eyJhbGciOiJS...",
+        "expiresIn": 900,
+        "refreshExpiresIn": 604800
+      }
+    },
+    {
+      "label": "confidential balances with the session",
+      "path": "/v0/account/balances",
+      "status": 200,
+      "response": {
+        "balances": []
+      }
+    },
+    {
+      "label": "top up: BSC USDT -> confidential (dry)",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:12.588Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000000000000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "d200a405-4eeb-45ef-bc5f-db326d4c48ea",
+        "timestamp": "2026-12-26T09:03:15.673Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "top up: BSC USDT -> confidential (dry, with session)",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:15.725Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000000000000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "54fc9795-4917-4270-959f-9f0ae217220d",
+        "timestamp": "2026-12-26T09:03:18.810Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "contribute: confidential -> public circle account (dry)",
+      "path": "/v0/quote",
+      "status": 201,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:18.864Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "CONFIDENTIAL_INTENTS",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000",
+        "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "recipientType": "INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS"
+      },
+      "response": {
+        "quote": {
+          "amountIn": "5000000",
+          "amountInFormatted": "5.0",
+          "amountInUsd": "4.996580000000",
+          "minAmountIn": "5000000",
+          "amountOut": "5000000",
+          "amountOutFormatted": "5.0",
+          "amountOutUsd": "4.996580000000",
+          "minAmountOut": "4950000",
+          "timeEstimate": 10,
+          "refundFee": "0",
+          "withdrawFee": "0"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "CONFIDENTIAL_INTENTS",
+          "destinationAsset": "nep141:usdt.tether-token.near",
+          "amount": "5000000",
+          "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "refundType": "CONFIDENTIAL_INTENTS",
+          "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+          "recipientType": "INTENTS",
+          "deadline": "2026-12-26T09:33:18.864Z",
+          "confidentiality": "basic",
+          "referral": "contri",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:5HLbJvRZ9WHHZKa2skqp7waP6dmVhZCutBoKQBJswW4uohBWHZo9Dw4Ax9ADDyByHjwGi2uoVuvHuNJhoE1QGMAh",
+        "timestamp": "2026-12-26T09:03:18.923Z",
+        "correlationId": "9a8452be-dd4c-43f4-9f02-136664454752"
+      }
+    },
+    {
+      "label": "contribute: confidential -> public circle account (dry, with session)",
+      "path": "/v0/quote",
+      "status": 201,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:19.108Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "CONFIDENTIAL_INTENTS",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000",
+        "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "recipientType": "INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS"
+      },
+      "response": {
+        "quote": {
+          "amountIn": "5000000",
+          "amountInFormatted": "5.0",
+          "amountInUsd": "4.996580000000",
+          "minAmountIn": "5000000",
+          "amountOut": "5000000",
+          "amountOutFormatted": "5.0",
+          "amountOutUsd": "4.996580000000",
+          "minAmountOut": "4950000",
+          "timeEstimate": 10,
+          "refundFee": "0",
+          "withdrawFee": "0"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "CONFIDENTIAL_INTENTS",
+          "destinationAsset": "nep141:usdt.tether-token.near",
+          "amount": "5000000",
+          "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "refundType": "CONFIDENTIAL_INTENTS",
+          "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+          "recipientType": "INTENTS",
+          "deadline": "2026-12-26T09:33:19.108Z",
+          "confidentiality": "basic",
+          "referral": "contri",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "userAccountId": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "appFees": []
+        },
+        "signature": "ed25519:3bwY8syPXshyD51XfKNPF9RFTULQFUvcT3zP788JYTtRpDRRUt5rPtcYCNRGpLJN1td6hLHmFJK3P4TnoSpkqUnu",
+        "timestamp": "2026-12-26T09:03:19.175Z",
+        "correlationId": "b7219c26-be39-467f-b3b5-c3d87e8f8320"
+      }
+    },
+    {
+      "label": "payout home: public circle account -> confidential (dry)",
+      "path": "/v0/quote",
+      "status": 201,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:19.234Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "refundType": "INTENTS"
+      },
+      "response": {
+        "quote": {
+          "amountIn": "5000000",
+          "amountInFormatted": "5.0",
+          "amountInUsd": "4.996580000000",
+          "minAmountIn": "5000000",
+          "amountOut": "5000000",
+          "amountOutFormatted": "5.0",
+          "amountOutUsd": "4.996580000000",
+          "minAmountOut": "4950000",
+          "timeEstimate": 10,
+          "refundFee": "0",
+          "withdrawFee": "0"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "INTENTS",
+          "destinationAsset": "nep141:usdt.tether-token.near",
+          "amount": "5000000",
+          "refundTo": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+          "refundType": "INTENTS",
+          "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "recipientType": "CONFIDENTIAL_INTENTS",
+          "deadline": "2026-12-26T09:33:19.234Z",
+          "confidentiality": "basic",
+          "referral": "contri",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:62Viy9d97tXoLFZ9EHWXTsAP6tj85jNhyX92f9gkNht4b7KVu7jNBHeRvYv49Q8aPTdm4TYdugoyNnCBz4S3tRpC",
+        "timestamp": "2026-12-26T09:03:19.292Z",
+        "correlationId": "1370e37b-bc13-4634-8a3a-cd9523d27f91"
+      }
+    },
+    {
+      "label": "payout home: public circle account -> confidential (dry, with session)",
+      "path": "/v0/quote",
+      "status": 201,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:19.350Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "INTENTS",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "refundType": "INTENTS"
+      },
+      "response": {
+        "quote": {
+          "amountIn": "5000000",
+          "amountInFormatted": "5.0",
+          "amountInUsd": "4.996580000000",
+          "minAmountIn": "5000000",
+          "amountOut": "5000000",
+          "amountOutFormatted": "5.0",
+          "amountOutUsd": "4.996580000000",
+          "minAmountOut": "4950000",
+          "timeEstimate": 10,
+          "refundFee": "0",
+          "withdrawFee": "0"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "INTENTS",
+          "destinationAsset": "nep141:usdt.tether-token.near",
+          "amount": "5000000",
+          "refundTo": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+          "refundType": "INTENTS",
+          "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "recipientType": "CONFIDENTIAL_INTENTS",
+          "deadline": "2026-12-26T09:33:19.350Z",
+          "confidentiality": "basic",
+          "referral": "contri",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "userAccountId": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "appFees": []
+        },
+        "signature": "ed25519:49ifZVSFoN9iqoz2keWf8SbHqfajKieP71A2gF4N1WxrpHGbVXvmbP7C6Ck15ZZhAMaAymmVhBqEBET4j8DkuuHD",
+        "timestamp": "2026-12-26T09:03:19.417Z",
+        "correlationId": "c231ea3a-05b6-4faf-a5ca-453cb1181dde"
+      }
+    },
+    {
+      "label": "cash out: confidential -> BSC (dry)",
+      "path": "/v0/quote",
+      "status": 201,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:19.475Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "CONFIDENTIAL_INTENTS",
+        "destinationAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "amount": "5000000",
+        "recipient": "0x2222222222222222222222222222222222222222",
+        "recipientType": "DESTINATION_CHAIN",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS"
+      },
+      "response": {
+        "quote": {
+          "amountIn": "5000000",
+          "amountInFormatted": "5.0",
+          "amountInUsd": "4.996580000000",
+          "minAmountIn": "5000000",
+          "amountOut": "4989152925428780889",
+          "amountOutFormatted": "4.989152925428780889",
+          "amountOutUsd": "4.985740344828",
+          "minAmountOut": "4939261396174493080",
+          "timeEstimate": 13,
+          "refundFee": "0",
+          "withdrawFee": "10006844683173866"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "CONFIDENTIAL_INTENTS",
+          "destinationAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+          "amount": "5000000",
+          "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "refundType": "CONFIDENTIAL_INTENTS",
+          "recipient": "0x2222222222222222222222222222222222222222",
+          "recipientType": "DESTINATION_CHAIN",
+          "deadline": "2026-12-26T09:33:19.475Z",
+          "confidentiality": "basic",
+          "referral": "contri",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "appFees": []
+        },
+        "signature": "ed25519:26nExjYf3JJzYQ6YJhQFvLMiX1Ahw6hLuYWDcfqPN9mvZ4RocHAyHq51H1D42Dy9pBMLV6qXGbZVxywv25mR9Uea",
+        "timestamp": "2026-12-26T09:03:19.544Z",
+        "correlationId": "648b5258-3452-4035-918c-41fd6df28a23"
+      }
+    },
+    {
+      "label": "cash out: confidential -> BSC (dry, with session)",
+      "path": "/v0/quote",
+      "status": 201,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:19.929Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "CONFIDENTIAL_INTENTS",
+        "destinationAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "amount": "5000000",
+        "recipient": "0x2222222222222222222222222222222222222222",
+        "recipientType": "DESTINATION_CHAIN",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS"
+      },
+      "response": {
+        "quote": {
+          "amountIn": "5000000",
+          "amountInFormatted": "5.0",
+          "amountInUsd": "4.996580000000",
+          "minAmountIn": "5000000",
+          "amountOut": "4989152925428780889",
+          "amountOutFormatted": "4.989152925428780889",
+          "amountOutUsd": "4.985740344828",
+          "minAmountOut": "4939261396174493080",
+          "timeEstimate": 13,
+          "refundFee": "0",
+          "withdrawFee": "10006844683173866"
+        },
+        "quoteRequest": {
+          "dry": true,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "CONFIDENTIAL_INTENTS",
+          "destinationAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+          "amount": "5000000",
+          "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "refundType": "CONFIDENTIAL_INTENTS",
+          "recipient": "0x2222222222222222222222222222222222222222",
+          "recipientType": "DESTINATION_CHAIN",
+          "deadline": "2026-12-26T09:33:19.929Z",
+          "confidentiality": "basic",
+          "referral": "contri",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "userAccountId": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "appFees": []
+        },
+        "signature": "ed25519:M46fJrMqYictU1dppnSbMZxwnHEjP91CcAYXRqKKT5cnSiwErn8n9dRW71L3pQTL5miXZbxrAkiuhefYvdz3AH2",
+        "timestamp": "2026-12-26T09:03:19.987Z",
+        "correlationId": "bc31d395-46ab-417c-98d6-ca1092736262"
+      }
+    },
+    {
+      "label": "top up (dry), session in User-Session",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:20.370Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000000000000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "68b8909b-95b5-4a58-8643-458816e4a543",
+        "timestamp": "2026-12-26T09:03:23.479Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "top up (dry), session in X-User-Session",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:23.533Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000000000000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "dbf74783-3a90-4672-a66c-ca290fd17904",
+        "timestamp": "2026-12-26T09:03:26.641Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "top up (dry), session in X-Session-Token",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:26.694Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000000000000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "5c9d9392-803b-456b-908c-3a2bbff5209b",
+        "timestamp": "2026-12-26T09:03:29.765Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "top up (dry), session in X-Access-Token",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:29.817Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000000000000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "8c73ce5b-ff1d-4a38-acf6-000ced9c3c8c",
+        "timestamp": "2026-12-26T09:03:33.082Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "top up (dry), session in Cookie",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:33.135Z",
+        "referral": "contri",
+        "dry": true,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000000000000000",
+        "recipient": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "recipientType": "CONFIDENTIAL_INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "71668d41-20fc-44bf-8df0-cef4019a64d1",
+        "timestamp": "2026-12-26T09:03:36.242Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "contribute leg (live quote)",
+      "path": "/v0/quote",
+      "status": 201,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:36.294Z",
+        "referral": "contri",
+        "dry": false,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep141:usdt.tether-token.near",
+        "depositType": "CONFIDENTIAL_INTENTS",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "5000000",
+        "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "recipientType": "INTENTS",
+        "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "refundType": "CONFIDENTIAL_INTENTS"
+      },
+      "response": {
+        "quote": {
+          "amountIn": "5000000",
+          "amountInFormatted": "5.0",
+          "amountInUsd": "4.996580000000",
+          "minAmountIn": "5000000",
+          "amountOut": "5000000",
+          "amountOutFormatted": "5.0",
+          "amountOutUsd": "4.996580000000",
+          "minAmountOut": "4950000",
+          "timeEstimate": 10,
+          "refundFee": "0",
+          "withdrawFee": "0",
+          "deadline": "2026-12-29T09:33:36.294Z",
+          "timeWhenInactive": "2026-12-29T09:33:36.294Z",
+          "depositAddress": "d5f6bdae4a7973c65bf5665d838ccf29da50a9b18c4e2102fdfd0395d11a8ddf"
+        },
+        "quoteRequest": {
+          "dry": false,
+          "depositMode": "SIMPLE",
+          "swapType": "EXACT_INPUT",
+          "slippageTolerance": 100,
+          "originAsset": "nep141:usdt.tether-token.near",
+          "depositType": "CONFIDENTIAL_INTENTS",
+          "destinationAsset": "nep141:usdt.tether-token.near",
+          "amount": "5000000",
+          "refundTo": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "refundType": "CONFIDENTIAL_INTENTS",
+          "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+          "recipientType": "INTENTS",
+          "deadline": "2026-12-26T09:33:36.294Z",
+          "confidentiality": "basic",
+          "referral": "contri",
+          "quoteWaitingTimeMs": 0,
+          "insured": false,
+          "userAccountId": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+          "appFees": []
+        },
+        "signature": "ed25519:2QsVBC5GhVDUKxcFqEBDBCpS7WZGALaa2pHke1ZH687eDhHd8aT4i2t2Ryui8MHD1EHXYWok4rVmGzUBv6Krr8ne",
+        "timestamp": "2026-12-26T09:03:36.370Z",
+        "correlationId": "a038640e-bbb0-4a5f-9169-8d4cd670c171"
+      }
+    },
+    {
+      "label": "generate-intent (nep413)",
+      "path": "/v0/generate-intent",
+      "status": 201,
+      "request": {
+        "type": "swap_transfer",
+        "standard": "nep413",
+        "signerId": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+        "depositAddress": "d5f6bdae4a7973c65bf5665d838ccf29da50a9b18c4e2102fdfd0395d11a8ddf"
+      },
+      "response": {
+        "intent": {
+          "standard": "nep413",
+          "payload": {
+            "message": "{\"deadline\":\"2026-12-29T09:33:36.294Z\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"d5f6bdae4a7973c65bf5665d838ccf29da50a9b18c4e2102fdfd0395d11a8ddf\",\"tokens\":{\"imt:51e8f94d77b5e90dc9852ca6113771e11e8382ce69473a75e313e41665de7cbe:nep141:usdt.tether-token.near\":\"5000000\"}}],\"signer_id\":\"f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a\"}",
+            "nonce": "Vij2xgDhEPMXgHWqkrSv9RjahY0nYOBVg353J7+Ypyw=",
+            "recipient": "intents.far"
+          }
+        },
+        "correlationId": "8f39de17-ada7-464e-8032-fb4372672db6"
+      }
+    },
+    {
+      "label": "submit-intent (no balance: should fail on balance, not signature)",
+      "path": "/v0/submit-intent",
+      "status": 201,
+      "request": {
+        "type": "swap_transfer",
+        "signedData": {
+          "standard": "nep413",
+          "payload": {
+            "message": "{\"deadline\":\"2026-12-29T09:33:36.294Z\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"d5f6bdae4a7973c65bf5665d838ccf29da50a9b18c4e2102fdfd0395d11a8ddf\",\"tokens\":{\"imt:51e8f94d77b5e90dc9852ca6113771e11e8382ce69473a75e313e41665de7cbe:nep141:usdt.tether-token.near\":\"5000000\"}}],\"signer_id\":\"f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a\"}",
+            "nonce": "Vij2xgDhEPMXgHWqkrSv9RjahY0nYOBVg353J7+Ypyw=",
+            "recipient": "intents.far"
+          },
+          "public_key": "ed25519:HUnuGwthdbh8BxG21ixEthcvMPmjU5L7Z3xDg8eJ3qm3",
+          "signature": "ed25519:662HdcD8tuvSLakudWuHM2wdKacwT5Xzh6LLF2yDeJRLq5K3i5rNtVZxY74paMKUnYoDPpWUiQ2dNS3yafv6qAye"
+        }
+      },
+      "response": {
+        "intentHash": "29taG9DPa2VeX5vLmFs8ipaXocg1dAC5vEARZKT8QuXR",
+        "correlationId": "6fce334e-e286-4b1a-9edc-b7c7e9e2245b"
+      }
+    },
+    {
+      "label": "direct top-up FLEX_INPUT + confidentiality basic (live)",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:36.987Z",
+        "referral": "contri",
+        "dry": false,
+        "swapType": "FLEX_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "3020000000000000000",
+        "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "recipientType": "INTENTS",
+        "refundTo": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "refundType": "INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "d86cfa0b-40c5-4b5d-9d76-82ff005def08",
+        "timestamp": "2026-12-26T09:03:40.057Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "direct top-up EXACT_INPUT + confidentiality basic (live)",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:40.109Z",
+        "referral": "contri",
+        "dry": false,
+        "swapType": "EXACT_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "3020000000000000000",
+        "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "recipientType": "INTENTS",
+        "refundTo": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "refundType": "INTENTS",
+        "confidentiality": "basic"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "b9255f96-8c58-4b4c-b846-122c3c03f038",
+        "timestamp": "2026-12-26T09:03:43.207Z",
+        "path": "/v0/quote"
+      }
+    },
+    {
+      "label": "direct top-up FLEX_INPUT, not confidential (live)",
+      "path": "/v0/quote",
+      "status": 400,
+      "request": {
+        "slippageTolerance": 100,
+        "deadline": "2026-12-26T09:33:43.260Z",
+        "referral": "contri",
+        "dry": false,
+        "swapType": "FLEX_INPUT",
+        "originAsset": "nep245:v2_1.omni.hot.tg:56_2CMMyVTGZkeyNZTSvS5sarzfir6g",
+        "depositType": "ORIGIN_CHAIN",
+        "destinationAsset": "nep141:usdt.tether-token.near",
+        "amount": "3020000000000000000",
+        "recipient": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "recipientType": "INTENTS",
+        "refundTo": "9e3cdebd5e4d09e0547158265c8b4705bea6282dc1705b0a24098be469322320",
+        "refundType": "INTENTS"
+      },
+      "response": {
+        "message": "No liquidity available",
+        "correlationId": "75ffe3f4-94bc-420f-bba9-473c17010003",
+        "timestamp": "2026-12-26T09:03:46.330Z",
+        "path": "/v0/quote"
+      }
+    }
+  ],
+  "vault": "f4d992cbda06cf7660e6c12c7a71d10c36578396d2a7aa7a440b1b854855827a",
+  "salt": "252812b3"
+}
