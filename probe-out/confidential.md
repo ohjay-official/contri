@@ -1,0 +1,27 @@
+# Confidential Intents probe
+
+Ran 2027-01-02T07:05:42.611Z. Partner key: true. Salt: 252812b3.
+
+| step | status | response |
+| --- | --- | --- |
+| authenticate (nep413, versioned nonce, empty intents) | 201 | {"accessToken":"eyJhbGciOiJS...","refreshToken":"eyJhbGciOiJS...","expiresIn":900,"refreshExpiresIn":604800} |
+| confidential balances with the session | 200 | {"balances":[]} |
+| top up: BSC USDT -> confidential (dry) | 400 | {"message":"No liquidity available","correlationId":"4014b84f-5736-4eba-8a9c-81b9182daba3","timestamp":"2027-01-02T07:05:46.495Z","path":"/v0/quote"} |
+| top up: BSC USDT -> confidential (dry, with session) | 400 | {"message":"No liquidity available","correlationId":"7049c42a-4dec-4bab-8247-8a602b2587c6","timestamp":"2027-01-02T07:05:49.643Z","path":"/v0/quote"} |
+| contribute: confidential -> public circle account (dry) | 201 | {"quote":{"amountIn":"5000000","amountInFormatted":"5.0","amountInUsd":"4.996145000000","minAmountIn":"5000000","amountOut":"5000000","amountOutFormatted":"5.0","amountOutUsd":"4.996145000000","minAmountOut":"4950000","timeEstimate":10,"refundFee":"0","withdrawFee":"0"},"quoteRequest":{"dry":true,"d |
+| contribute: confidential -> public circle account (dry, with session) | 201 | {"quote":{"amountIn":"5000000","amountInFormatted":"5.0","amountInUsd":"4.996145000000","minAmountIn":"5000000","amountOut":"5000000","amountOutFormatted":"5.0","amountOutUsd":"4.996145000000","minAmountOut":"4950000","timeEstimate":10,"refundFee":"0","withdrawFee":"0"},"quoteRequest":{"dry":true,"d |
+| payout home: public circle account -> confidential (dry) | 201 | {"quote":{"amountIn":"5000000","amountInFormatted":"5.0","amountInUsd":"4.996145000000","minAmountIn":"5000000","amountOut":"5000000","amountOutFormatted":"5.0","amountOutUsd":"4.996145000000","minAmountOut":"4950000","timeEstimate":10,"refundFee":"0","withdrawFee":"0"},"quoteRequest":{"dry":true,"d |
+| payout home: public circle account -> confidential (dry, with session) | 201 | {"quote":{"amountIn":"5000000","amountInFormatted":"5.0","amountInUsd":"4.996145000000","minAmountIn":"5000000","amountOut":"5000000","amountOutFormatted":"5.0","amountOutUsd":"4.996145000000","minAmountOut":"4950000","timeEstimate":10,"refundFee":"0","withdrawFee":"0"},"quoteRequest":{"dry":true,"d |
+| cash out: confidential -> BSC (dry) | 201 | {"quote":{"amountIn":"5000000","amountInFormatted":"5.0","amountInUsd":"4.996145000000","minAmountIn":"5000000","amountOut":"4988484112710898800","amountOutFormatted":"4.9884841127108988","amountOutUsd":"4.984637991460","minAmountOut":"4938599271583789812","timeEstimate":15,"refundFee":"0","withdraw |
+| cash out: confidential -> BSC (dry, with session) | 201 | {"quote":{"amountIn":"5000000","amountInFormatted":"5.0","amountInUsd":"4.996145000000","minAmountIn":"5000000","amountOut":"4988484112710898800","amountOutFormatted":"4.9884841127108988","amountOutUsd":"4.984637991460","minAmountOut":"4938599271583789812","timeEstimate":15,"refundFee":"0","withdraw |
+| top up (dry), session in User-Session | 400 | {"message":"No liquidity available","correlationId":"4fd20889-00b3-4618-bac0-d28101cdeed3","timestamp":"2027-01-02T07:05:54.346Z","path":"/v0/quote"} |
+| top up (dry), session in X-User-Session | 400 | {"message":"No liquidity available","correlationId":"45d75386-8afc-4dc7-88ce-d0b5c08e017e","timestamp":"2027-01-02T07:05:57.499Z","path":"/v0/quote"} |
+| top up (dry), session in X-Session-Token | 400 | {"message":"No liquidity available","correlationId":"3ddc6b28-caa6-4856-aa41-f419988dddee","timestamp":"2027-01-02T07:06:00.695Z","path":"/v0/quote"} |
+| top up (dry), session in X-Access-Token | 400 | {"message":"No liquidity available","correlationId":"da82c41c-d033-4982-87b1-22d008f00a93","timestamp":"2027-01-02T07:06:03.858Z","path":"/v0/quote"} |
+| top up (dry), session in Cookie | 400 | {"message":"No liquidity available","correlationId":"6ef5f6ea-8a7a-48a0-8fbf-e28592eeb99e","timestamp":"2027-01-02T07:06:07.008Z","path":"/v0/quote"} |
+| contribute leg (live quote) | 201 | {"quote":{"amountIn":"5000000","amountInFormatted":"5.0","amountInUsd":"4.996380000000","minAmountIn":"5000000","amountOut":"5000000","amountOutFormatted":"5.0","amountOutUsd":"4.996380000000","minAmountOut":"4950000","timeEstimate":10,"refundFee":"0","withdrawFee":"0","deadline":"2027-01-05T07:36:0 |
+| generate-intent (nep413) | 201 | {"intent":{"standard":"nep413","payload":{"message":"{\"deadline\":\"2027-01-05T07:36:07.074Z\",\"intents\":[{\"intent\":\"transfer\",\"receiver_id\":\"c5aea59d25589799f71f9f2a63f86a0b78183536fa5c617bbc3b54bca6b7dd9a\",\"tokens\":{\"imt:51e8f94d77b5e90dc9852ca6113771e11e8382ce69473a75e313e41665de7cb |
+| submit-intent (no balance: should fail on balance, not signature) | 201 | {"intentHash":"EzWBiLS9SsNLgc5P44iWWk6dh3dkvhkqwSPZ2cpaZvVk","correlationId":"2cbbdab4-ef6b-4d04-aa63-40eff0187e2e"} |
+| direct top-up FLEX_INPUT + confidentiality basic (live) | 400 | {"message":"No liquidity available","correlationId":"8ffdd4fb-5c95-4afc-a1c4-b761dda459d8","timestamp":"2027-01-02T07:06:10.974Z","path":"/v0/quote"} |
+| direct top-up EXACT_INPUT + confidentiality basic (live) | 400 | {"message":"No liquidity available","correlationId":"0c8a9fc9-1629-41b7-b51e-138173c5183e","timestamp":"2027-01-02T07:06:14.123Z","path":"/v0/quote"} |
+| direct top-up FLEX_INPUT, not confidential (live) | 400 | {"message":"No liquidity available","correlationId":"2a42f41a-0588-4003-b6c0-b765c875625a","timestamp":"2027-01-02T07:06:17.283Z","path":"/v0/quote"} |
